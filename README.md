@@ -17,7 +17,7 @@ It runs at home.
 | System | Stack | Scope |
 | :--- | :--- | :--- |
 | `ops-telemetry-log` | Python, systemd | Captures daily health snapshots and pipeline metric logs across local services. |
-| `virtual-ai-village` | Python, Web UI | Renders live status for background agents and automated media runs in a 3D pixel view. |
+| `virtual-ai-village` | Python, Web UI | Shows live status for background agents and media runs in a 3D pixel view. |
 | `offline-qc` | JavaScript, HTML | Handles field quality-control checks with an offline-first frontend and sync backend. |
 | `passkey-auth-mvp` | TypeScript | Tests passwordless WebAuthn login and passkey registration flows. |
 | `cv-screener` | TypeScript | Parses and compares candidate resumes against job requirements. |
@@ -31,6 +31,6 @@ It runs at home.
   <img alt="Environment and Tooling" src="./assets/stack-light.svg" width="100%">
 </picture>
 
-<br>
+---
 
 If you want to reach out, open an issue in this repository.
