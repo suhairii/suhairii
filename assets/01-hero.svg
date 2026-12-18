@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344" role="img" aria-label="Muhammad Suhairi, Full-Stack and Systems Engineer">
+  <style>
+    .rise-1 { animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .rise-2 { animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
+    .rise-3 { animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <defs>
+    <!-- Overhead stadium spotlights -->
+    <linearGradient id="spot-left" x1="0.2" y1="0" x2="0.45" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spot-right" x1="0.85" y1="0" x2="0.65" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Crimson rail sweep -->
+    <linearGradient id="rail-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Subtle holographic accreditation chip -->
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4f4ff"/>
+      <stop offset="35%" stop-color="#e5d4ff"/>
+      <stop offset="70%" stop-color="#ffd4e5"/>
+      <stop offset="100%" stop-color="#d4ffe4"/>
+    </linearGradient>
+    <clipPath id="hero-frame">
+      <rect x="0.5" y="0.5" width="839" height="343" rx="6"/>
+    </clipPath>
+    <clipPath id="pass-clip">
+      <rect x="576" y="106" width="228" height="212" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-frame)">
+    <!-- Deep Pitch Obsidian Canvas -->
+    <rect width="840" height="344" fill="#0A0B0D"/>
+
+    <!-- Stadium Spotlights -->
+    <polygon points="80,44 260,44 430,344 10,344" fill="url(#spot-left)"/>
+    <polygon points="620,44 820,44 840,344 500,344" fill="url(#spot-right)"/>
+
+    <!-- Subtle Tactical Pitch Center-Circle Behind Hero -->
+    <g stroke="#ffffff" stroke-opacity="0.055" fill="none">
+      <circle cx="195" cy="196" r="118" stroke-width="1"/>
+      <circle cx="195" cy="196" r="118" stroke-width="1" stroke-dasharray="3 12" stroke-opacity="0.11">
+        <animateTransform attributeName="transform" type="rotate" from="0 195 196" to="360 195 196" dur="60s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="195" cy="196" r="3" fill="#ffffff" fill-opacity="0.1"/>
+      <line x1="195" y1="54" x2="195" y2="338" stroke-width="1"/>
+      <line x1="40" y1="196" x2="350" y2="196" stroke-width="1"/>
+    </g>
+
+    <!-- Top Broadcast Navigation Bar -->
+    <rect x="0" y="0" width="840" height="44" fill="#0D0E11"/>
+    <!-- MS Red Brand Mark -->
+    <rect x="24" y="9" width="26" height="26" rx="4" fill="#D20515"/>
+    <text x="37" y="26.5" text-anchor="middle" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="900" letter-spacing="0.4">MS</text>
+    <text x="58" y="19" fill="#8A909B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="1.4">MUHAMMAD</text>
+    <text x="58" y="32" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1">SUHAIRI</text>
+
+    <!-- Broadcast Nav Labels -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2">
+      <text x="234" y="25.5" fill="#5D626D">01</text>
+      <text x="252" y="25.5" fill="#C9CDD4" font-weight="600">SCOUTING</text>
+      <text x="334" y="25.5" fill="#5D626D">02</text>
+      <text x="352" y="25.5" fill="#C9CDD4" font-weight="600">HIGHLIGHTS</text>
+      <text x="448" y="25.5" fill="#5D626D">03</text>
+      <text x="466" y="25.5" fill="#C9CDD4" font-weight="600">FORMATION</text>
+      <text x="554" y="25.5" fill="#5D626D">04</text>
+      <text x="572" y="25.5" fill="#C9CDD4" font-weight="600">CONTACT</text>
+    </g>
+
+    <!-- Top Right Broadcast Counter -->
+    <rect x="708" y="11" width="40" height="22" fill="#1A1C21"/>
+    <circle cx="718" cy="22" r="2.8" fill="#D20515">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="726" y="25.5" fill="#9DA3AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">SEC</text>
+    <rect x="748" y="11" width="28" height="22" fill="#FFFFFF"/>
+    <text x="762" y="25.5" text-anchor="middle" fill="#101114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="800">01</text>
+    <rect x="776" y="11" width="32" height="22" fill="#1A1C21"/>
+    <text x="792" y="25.5" text-anchor="middle" fill="#8A909B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="600">/04</text>
+
+    <!-- Iconic Crimson 2px Broadcast Rail with Station Nodes -->
+    <rect x="0" y="44" width="840" height="2" fill="#D20515"/>
+    <rect x="-140" y="44" width="140" height="2" fill="url(#rail-sweep)">
+      <animate attributeName="x" from="-140" to="840" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="86" y="42" width="6" height="6" fill="#0A0B0D" stroke="#D20515" stroke-width="1"/>
+    <rect x="290" y="42" width="6" height="6" fill="#0A0B0D" stroke="#D20515" stroke-width="1"/>
+    <rect x="520" y="42" width="6" height="6" fill="#0A0B0D" stroke="#D20515" stroke-width="1"/>
+    <rect x="740" y="42" width="6" height="6" fill="#0A0B0D" stroke="#D20515" stroke-width="1"/>
+
+    <!-- LEFT HERO BLOCK -->
+    <!-- Scene Eyebrow -->
+    <rect class="rise-1" x="32" y="68" width="6" height="6" fill="#D20515"/>
+    <text class="rise-1" x="45" y="74.5" fill="#8E94A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.6">SCENE 01  /  KICK-OFF</text>
+
+    <!-- Segmented Broadcast Status Pills -->
+    <g class="rise-1">
+      <rect x="32" y="86" width="90" height="24" fill="#D20515"/>
+      <circle cx="45" cy="98" r="3" fill="#FFFFFF">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="54" y="102" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1">AVAILABLE</text>
+
+      <rect x="122" y="86" width="118" height="24" fill="#FFFFFF"/>
+      <text x="181" y="102" text-anchor="middle" fill="#101114" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1">JAKARTA / WIB</text>
+
+      <rect x="240" y="86" width="54" height="24" fill="#2A2D33"/>
+      <text x="267" y="102" text-anchor="middle" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1">NO. 10</text>
+    </g>
+
+    <!-- Massive Stacked Broadcast Display Name -->
+    <text class="rise-2" x="30" y="168" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-0.8">MUHAMMAD</text>
+    <text class="rise-2" x="30" y="218" fill="#D20515" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-0.8">SUHAIRI</text>
+
+    <!-- NOW PLAYING AS Segmented Role Strip -->
+    <g class="rise-3">
+      <rect x="32" y="234" width="106" height="26" fill="#2A2D33"/>
+      <text x="85" y="250.5" text-anchor="middle" fill="#C9CDD4" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">NOW PLAYING AS</text>
+      <rect x="138" y="234" width="234" height="26" fill="#FFFFFF"/>
+      <text x="255" y="251" text-anchor="middle" fill="#101114" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="12" font-weight="900" letter-spacing="1">FULL-STACK &amp; SYSTEMS ENGINEER</text>
+    </g>
+
+    <!-- Scoreboard Stat Strip -->
+    <g class="rise-3">
+      <!-- Cell 1 -->
+      <rect x="32" y="274" width="154" height="46" fill="#121418" stroke="#24272E" stroke-width="1"/>
+      <rect x="32" y="274" width="154" height="16" fill="#1B1E24"/>
+      <text x="40" y="285" fill="#8A909B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1.2">SHIPPING</text>
+      <text x="40" y="311" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="0.6">WEB / MOBILE / AI</text>
+
+      <!-- Cell 2 -->
+      <rect x="194" y="274" width="166" height="46" fill="#121418" stroke="#24272E" stroke-width="1"/>
+      <rect x="194" y="274" width="166" height="16" fill="#1B1E24"/>
+      <text x="202" y="285" fill="#8A909B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1.2">PRODUCTION OPS</text>
+      <text x="202" y="311" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="0.6">CLOUD / K8S / LINUX</text>
+
+      <!-- Cell 3 -->
+      <rect x="368" y="274" width="118" height="46" fill="#FFFFFF"/>
+      <rect x="368" y="274" width="118" height="16" fill="#2A2D33"/>
+      <text x="376" y="285" fill="#C9CDD4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1.2">LOCAL / WIB</text>
+      <text x="376" y="311" fill="#101114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="800">UTC+07:00</text>
+    </g>
+
+    <!-- RIGHT BLOCK: OFFICIAL ACCREDITATION LANYARD PASS (Signature Portfolio Motif) -->
+    <!-- Hanging Lanyard Strap with Red Stitching -->
+    <rect x="684" y="46" width="12" height="42" fill="#121418"/>
+    <line x1="687" y1="46" x2="687" y2="88" stroke="#D20515" stroke-width="1" stroke-dasharray="3 2"/>
+    <line x1="693" y1="46" x2="693" y2="88" stroke="#D20515" stroke-width="1" stroke-dasharray="3 2"/>
+    <!-- Metallic Clip -->
+    <rect x="683" y="86" width="14" height="15" rx="3" fill="#B8BDC7"/>
+    <circle cx="690" cy="99" r="5" fill="#E4E7ED" stroke="#7E8490" stroke-width="1"/>
+    <circle cx="690" cy="99" r="2" fill="#101114"/>
+
+    <!-- Accreditation Card Body -->
+    <g clip-path="url(#pass-clip)">
+      <rect x="576" y="106" width="228" height="212" fill="#FAFAFA"/>
+      <!-- Dark Pass Header -->
+      <rect x="576" y="106" width="228" height="46" fill="#101114"/>
+      <!-- Lanyard Slot -->
+      <rect x="676" y="112" width="28" height="4" rx="2" fill="#FAFAFA"/>
+      <text x="590" y="131" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.4">OFFICIAL ACCREDITATION</text>
+      <text x="590" y="143" fill="#7D838E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="1">SEASON 26/27</text>
+      <!-- Holographic Foil Chip -->
+      <rect x="774" y="121" width="18" height="18" rx="3" fill="url(#holo)">
+        <animate attributeName="opacity" values="0.85;1;0.75;0.85" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <!-- Red Divider -->
+      <rect x="576" y="152" width="228" height="3" fill="#D20515"/>
+
+      <!-- Inner Tactical Graphic Window -->
+      <rect x="590" y="165" width="200" height="72" rx="4" fill="#101114"/>
+      <g stroke="#ffffff" stroke-opacity="0.1" fill="none">
+        <rect x="598" y="173" width="184" height="56"/>
+        <line x1="690" y1="173" x2="690" y2="229"/>
+        <circle cx="690" cy="201" r="15"/>
+        <rect x="598" y="187" width="22" height="28"/>
+        <rect x="760" y="187" width="22" height="28"/>
+      </g>
+      <!-- Active Nodes on Mini Pitch -->
+      <circle cx="628" cy="201" r="3" fill="#D20515"/>
+      <circle cx="668" cy="186" r="2.5" fill="#FFFFFF"/>
+      <circle cx="668" cy="216" r="2.5" fill="#FFFFFF"/>
+      <circle cx="712" cy="201" r="3" fill="#D20515">
+        <animate attributeName="r" values="2.5;4.5;2.5" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="748" cy="188" r="2.5" fill="#FFFFFF"/>
+      <circle cx="748" cy="214" r="2.5" fill="#FFFFFF"/>
+      <!-- Red ALL ZONES Pill -->
+      <rect x="598" y="216" width="54" height="14" rx="2" fill="#D20515"/>
+      <text x="625" y="226" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" font-weight="700" letter-spacing="0.8">ALL ZONES</text>
+      <text x="782" y="225" text-anchor="end" fill="#8A909B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" letter-spacing="0.6">06.20S 106.84E</text>
+
+      <!-- Pass Holder Info -->
+      <text x="590" y="258" fill="#101114" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="0.5">MUHAMMAD SUHAIRI</text>
+      <text x="590" y="272" fill="#5A606B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="0.6">FULL-STACK &amp; SYSTEMS</text>
+
+      <line x1="590" y1="284" x2="790" y2="284" stroke="#E2E5EA" stroke-width="1"/>
+      <text x="590" y="303" fill="#101114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5">@SUHAIRII</text>
+      <!-- Crisp Mini Barcode -->
+      <g fill="#101114">
+        <rect x="740" y="292" width="2" height="14"/>
+        <rect x="744" y="292" width="1" height="14"/>
+        <rect x="747" y="292" width="3" height="14"/>
+        <rect x="752" y="292" width="1" height="14"/>
+        <rect x="755" y="292" width="2" height="14"/>
+        <rect x="759" y="292" width="1" height="14"/>
+        <rect x="762" y="292" width="3" height="14"/>
+        <rect x="767" y="292" width="2" height="14"/>
+        <rect x="771" y="292" width="1" height="14"/>
+        <rect x="774" y="292" width="2" height="14"/>
+        <rect x="778" y="292" width="3" height="14"/>
+        <rect x="783" y="292" width="1" height="14"/>
+        <rect x="786" y="292" width="2" height="14"/>
+      </g>
+    </g>
+    <rect x="576" y="106" width="228" height="212" rx="8" fill="none" stroke="#2D313A" stroke-width="1"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="343" rx="6" fill="none" stroke="#23252C" stroke-width="1"/>
+</svg>

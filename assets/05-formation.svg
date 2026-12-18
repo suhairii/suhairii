@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268" role="img" aria-label="Tech Formation, Complete Stack">
+  <defs>
+    <clipPath id="fm-clip">
+      <rect x="0.5" y="0.5" width="839" height="267" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fm-clip)">
+    <rect width="840" height="268" fill="#0A0B0D"/>
+
+    <!-- Subtle Tactical Pitch Geometry Background -->
+    <g stroke="#ffffff" stroke-opacity="0.035" fill="none">
+      <rect x="20" y="56" width="800" height="196"/>
+      <line x1="420" y1="56" x2="420" y2="252"/>
+      <circle cx="420" cy="154" r="56"/>
+      <circle cx="420" cy="154" r="2.5" fill="#ffffff" fill-opacity="0.05"/>
+    </g>
+
+    <!-- Top Section Bar -->
+    <rect x="0" y="0" width="840" height="44" fill="#0E1014"/>
+    <line x1="0" y1="44" x2="840" y2="44" stroke="#22252C" stroke-width="1"/>
+    <rect x="24" y="19" width="6" height="6" fill="#D20515"/>
+    <text x="38" y="25.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6">SCENE 04  /  TECH FORMATION</text>
+
+    <!-- Signature Portfolio 4-3-3 Formation Badge -->
+    <rect x="652" y="11" width="90" height="22" fill="#2A2D33"/>
+    <text x="697" y="25" text-anchor="middle" fill="#C9CDD4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.2">FORMATION</text>
+    <rect x="742" y="11" width="74" height="22" fill="#FFFFFF"/>
+    <text x="779" y="26.5" text-anchor="middle" fill="#101114" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="14" font-weight="900" letter-spacing="1.2">4-3-3</text>
+
+    <!-- 4 Squad Columns (Every Single Tech Retained) -->
+    <!-- Col 1: Languages & UI -->
+    <rect x="20" y="58" width="191" height="192" fill="#101216" fill-opacity="0.92" stroke="#23262E" stroke-width="1"/>
+    <rect x="20" y="58" width="191" height="28" fill="#15181F"/>
+    <rect x="28" y="65" width="18" height="14" fill="#D20515"/>
+    <text x="37" y="75" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="800">01</text>
+    <text x="52" y="75.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.9">LANGUAGES &amp; UI</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+      <text x="32" y="109" fill="#FFFFFF">Python / TypeScript</text>
+      <text x="32" y="132" fill="#E4E7ED">Go (Golang) / Bash</text>
+      <text x="32" y="155" fill="#D0D4DC">JavaScript / PHP / Dart</text>
+      <text x="32" y="178" fill="#BCC1CB">Next.js / React</text>
+      <text x="32" y="201" fill="#A9AEB8">Svelte / Vite / Tailwind</text>
+      <text x="32" y="224" fill="#9298A3">Flutter / HTML &amp; CSS</text>
+    </g>
+
+    <!-- Col 2: Backend & Data -->
+    <rect x="223" y="58" width="191" height="192" fill="#101216" fill-opacity="0.92" stroke="#23262E" stroke-width="1"/>
+    <rect x="223" y="58" width="191" height="28" fill="#15181F"/>
+    <rect x="231" y="65" width="18" height="14" fill="#D20515"/>
+    <text x="240" y="75" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="800">02</text>
+    <text x="255" y="75.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.9">BACKEND &amp; DATA</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+      <text x="235" y="109" fill="#FFFFFF">Django / Laravel</text>
+      <text x="235" y="132" fill="#E4E7ED">FastAPI / Flask</text>
+      <text x="235" y="155" fill="#D0D4DC">Node.js / REST APIs</text>
+      <text x="235" y="178" fill="#BCC1CB">PostgreSQL (Supabase)</text>
+      <text x="235" y="201" fill="#A9AEB8">MySQL / Firebase</text>
+      <text x="235" y="224" fill="#9298A3">JWT / Webhooks / SQL</text>
+    </g>
+
+    <!-- Col 3: Cloud & Ops -->
+    <rect x="426" y="58" width="191" height="192" fill="#101216" fill-opacity="0.92" stroke="#23262E" stroke-width="1"/>
+    <rect x="426" y="58" width="191" height="28" fill="#15181F"/>
+    <rect x="434" y="65" width="18" height="14" fill="#D20515"/>
+    <text x="443" y="75" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="800">03</text>
+    <text x="458" y="75.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.9">CLOUD &amp; OPS</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+      <text x="438" y="109" fill="#FFFFFF">Tencent Cloud (CVM/CLB)</text>
+      <text x="438" y="132" fill="#E4E7ED">Kubernetes (TKE)</text>
+      <text x="438" y="155" fill="#D0D4DC">CLS &amp; APM Telemetry</text>
+      <text x="438" y="178" fill="#BCC1CB">Arch Linux / systemd</text>
+      <text x="438" y="201" fill="#A9AEB8">Docker / Nginx</text>
+      <text x="438" y="224" fill="#9298A3">Tailscale / Synology</text>
+    </g>
+
+    <!-- Col 4: AI & Automation -->
+    <rect x="629" y="58" width="191" height="192" fill="#101216" fill-opacity="0.92" stroke="#23262E" stroke-width="1"/>
+    <rect x="629" y="58" width="191" height="28" fill="#15181F"/>
+    <rect x="637" y="65" width="18" height="14" fill="#D20515"/>
+    <text x="646" y="75" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="800">04</text>
+    <text x="661" y="75.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.9">AI &amp; AUTOMATION</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+      <text x="641" y="109" fill="#FFFFFF">n8n Workflows</text>
+      <text x="641" y="132" fill="#E4E7ED">Agent Orchestration</text>
+      <text x="641" y="155" fill="#D0D4DC">Ollama / Groq / Gemini</text>
+      <text x="641" y="178" fill="#BCC1CB">Speech-to-Text (Vexa)</text>
+      <text x="641" y="201" fill="#A9AEB8">Playwright Automation</text>
+      <text x="641" y="224" fill="#9298A3">LLMOps / Discord API</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="267" rx="6" fill="none" stroke="#23252C" stroke-width="1"/>
+</svg>

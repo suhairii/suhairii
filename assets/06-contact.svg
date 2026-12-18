@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="92" viewBox="0 0 840 92" role="img" aria-label="Full-Time Contact Banner">
+  <defs>
+    <clipPath id="ct-clip">
+      <rect x="0.5" y="0.5" width="839" height="91" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ct-clip)">
+    <rect width="840" height="92" fill="#0A0B0D"/>
+    <rect x="0" y="0" width="840" height="2.5" fill="#D20515"/>
+
+    <rect x="24" y="22" width="6" height="6" fill="#D20515"/>
+    <text x="38" y="28.5" fill="#8A909B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.6">FULL-TIME  /  DIRECT CHANNELS</text>
+
+    <text x="24" y="60" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="24" font-weight="900" letter-spacing="0.6">OPEN FOR TECHNICAL WORK &amp; COLLABORATION</text>
+    <text x="24" y="78" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Write by email or LinkedIn, or open the interactive portfolio at suhairi-portfolio.vercel.app.</text>
+
+    <!-- Right MS Stamp -->
+    <rect x="782" y="28" width="34" height="34" rx="4" fill="#D20515"/>
+    <text x="799" y="50" text-anchor="middle" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="16" font-weight="900">MS</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="91" rx="6" fill="none" stroke="#23252C" stroke-width="1"/>
+</svg>

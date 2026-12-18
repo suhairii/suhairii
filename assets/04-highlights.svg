@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="428" viewBox="0 0 840 428" role="img" aria-label="Match Highlights, Selected Builds">
+  <defs>
+    <clipPath id="hl-clip">
+      <rect x="0.5" y="0.5" width="839" height="427" rx="6"/>
+    </clipPath>
+    <linearGradient id="hl-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D20515" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D20515" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D20515" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hl-clip)">
+    <rect width="840" height="428" fill="#0A0B0D"/>
+
+    <!-- Top Section Bar -->
+    <rect x="0" y="0" width="840" height="44" fill="#0E1014"/>
+    <line x1="0" y1="44" x2="840" y2="44" stroke="#22252C" stroke-width="1"/>
+    <rect x="-180" y="43" width="180" height="2" fill="url(#hl-sweep)">
+      <animate attributeName="x" from="-180" to="840" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="24" y="19" width="6" height="6" fill="#D20515"/>
+    <text x="38" y="25.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6">SCENE 03  /  MATCH HIGHLIGHTS</text>
+    <rect x="698" y="12" width="118" height="20" fill="#FFFFFF"/>
+    <text x="757" y="25" text-anchor="middle" fill="#101114" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="900" letter-spacing="1">06 FEATURED BUILDS</text>
+
+    <!-- CARD 01: VOLTRA -->
+    <rect x="20" y="60" width="392" height="110" fill="#101216" stroke="#23262E" stroke-width="1"/>
+    <rect x="20" y="60" width="3" height="110" fill="#D20515"/>
+    <rect x="36" y="73" width="24" height="18" fill="#D20515"/>
+    <text x="48" y="85.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800">01</text>
+    <text x="68" y="86.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.6">VOLTRA (SONIC CORE V1)</text>
+    <text x="398" y="85" text-anchor="end" fill="#6F7582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">2026</text>
+    <text x="36" y="111" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Google Meet bot capturing live audio for real-time</text>
+    <text x="36" y="128" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Vexa transcripts and Groq LLM interview summaries.</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">
+      <rect x="36" y="142" width="54" height="17" fill="#1A1D24"/><text x="63" y="153.5" text-anchor="middle" fill="#E4E7ED">NEXT.JS</text>
+      <rect x="96" y="142" width="34" height="17" fill="#1A1D24"/><text x="113" y="153.5" text-anchor="middle" fill="#E4E7ED">N8N</text>
+      <rect x="136" y="142" width="42" height="17" fill="#1A1D24"/><text x="157" y="153.5" text-anchor="middle" fill="#E4E7ED">GROQ</text>
+      <rect x="184" y="142" width="64" height="17" fill="#1A1D24"/><text x="216" y="153.5" text-anchor="middle" fill="#E4E7ED">VEXA STT</text>
+    </g>
+
+    <!-- CARD 02: JOB TRACKER -->
+    <rect x="428" y="60" width="392" height="110" fill="#101216" stroke="#23262E" stroke-width="1"/>
+    <rect x="428" y="60" width="3" height="110" fill="#D20515"/>
+    <rect x="444" y="73" width="24" height="18" fill="#D20515"/>
+    <text x="456" y="85.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800">02</text>
+    <text x="476" y="86.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.6">JOB TRACKER (ATS)</text>
+    <text x="806" y="85" text-anchor="end" fill="#6F7582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">2026</text>
+    <text x="444" y="111" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Application tracking platform with stage pipelines</text>
+    <text x="444" y="128" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">and JWT auth over a Go and PostgreSQL backend.</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">
+      <rect x="444" y="142" width="54" height="17" fill="#1A1D24"/><text x="471" y="153.5" text-anchor="middle" fill="#E4E7ED">NEXT.JS</text>
+      <rect x="504" y="142" width="30" height="17" fill="#1A1D24"/><text x="519" y="153.5" text-anchor="middle" fill="#E4E7ED">GO</text>
+      <rect x="540" y="142" width="64" height="17" fill="#1A1D24"/><text x="572" y="153.5" text-anchor="middle" fill="#E4E7ED">SUPABASE</text>
+      <rect x="610" y="142" width="34" height="17" fill="#1A1D24"/><text x="627" y="153.5" text-anchor="middle" fill="#E4E7ED">JWT</text>
+    </g>
+
+    <!-- CARD 03: AI CV SCREENING -->
+    <rect x="20" y="182" width="392" height="110" fill="#101216" stroke="#23262E" stroke-width="1"/>
+    <rect x="20" y="182" width="3" height="110" fill="#2A2D33"/>
+    <rect x="36" y="195" width="24" height="18" fill="#D20515"/>
+    <text x="48" y="207.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800">03</text>
+    <text x="68" y="208.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.6">AI CV SCREENING PLATFORM</text>
+    <text x="398" y="207" text-anchor="end" fill="#6F7582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">2026</text>
+    <text x="36" y="233" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Extracts PDF resume records through n8n webhooks</text>
+    <text x="36" y="250" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">and scores candidate fit with Google Gemini.</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">
+      <rect x="36" y="264" width="54" height="17" fill="#1A1D24"/><text x="63" y="275.5" text-anchor="middle" fill="#E4E7ED">NEXT.JS</text>
+      <rect x="96" y="264" width="34" height="17" fill="#1A1D24"/><text x="113" y="275.5" text-anchor="middle" fill="#E4E7ED">N8N</text>
+      <rect x="136" y="264" width="74" height="17" fill="#1A1D24"/><text x="173" y="275.5" text-anchor="middle" fill="#E4E7ED">GEMINI API</text>
+    </g>
+
+    <!-- CARD 04: HR ASSESSMENT -->
+    <rect x="428" y="182" width="392" height="110" fill="#101216" stroke="#23262E" stroke-width="1"/>
+    <rect x="428" y="182" width="3" height="110" fill="#2A2D33"/>
+    <rect x="444" y="195" width="24" height="18" fill="#D20515"/>
+    <text x="456" y="207.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800">04</text>
+    <text x="476" y="208.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.6">HR ASSESSMENT PLATFORM</text>
+    <text x="806" y="207" text-anchor="end" fill="#6F7582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">2026</text>
+    <text x="444" y="233" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Online psychometric and technical exam platform</text>
+    <text x="444" y="250" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">built with automated candidate scoring logic.</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">
+      <rect x="444" y="264" width="54" height="17" fill="#1A1D24"/><text x="471" y="275.5" text-anchor="middle" fill="#E4E7ED">NEXT.JS</text>
+      <rect x="504" y="264" width="46" height="17" fill="#1A1D24"/><text x="527" y="275.5" text-anchor="middle" fill="#E4E7ED">REACT</text>
+      <rect x="556" y="264" width="74" height="17" fill="#1A1D24"/><text x="593" y="275.5" text-anchor="middle" fill="#E4E7ED">JAVASCRIPT</text>
+    </g>
+
+    <!-- CARD 05: OFFICE OPS -->
+    <rect x="20" y="304" width="392" height="106" fill="#101216" stroke="#23262E" stroke-width="1"/>
+    <rect x="20" y="304" width="3" height="106" fill="#2A2D33"/>
+    <rect x="36" y="317" width="24" height="18" fill="#D20515"/>
+    <text x="48" y="329.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800">05</text>
+    <text x="68" y="330.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.6">OFFICE OPS RESERVATION</text>
+    <text x="398" y="329" text-anchor="end" fill="#6F7582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">2026</text>
+    <text x="36" y="355" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Internal booking system for vehicles and rooms</text>
+    <text x="36" y="372" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">with conflict guards and barcode HR check-ins.</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">
+      <rect x="36" y="384" width="52" height="17" fill="#1A1D24"/><text x="62" y="395.5" text-anchor="middle" fill="#E4E7ED">DJANGO</text>
+      <rect x="94" y="384" width="34" height="17" fill="#1A1D24"/><text x="111" y="395.5" text-anchor="middle" fill="#E4E7ED">ORM</text>
+      <rect x="134" y="384" width="74" height="17" fill="#1A1D24"/><text x="171" y="395.5" text-anchor="middle" fill="#E4E7ED">JAVASCRIPT</text>
+    </g>
+
+    <!-- CARD 06: JINNI -->
+    <rect x="428" y="304" width="392" height="106" fill="#101216" stroke="#23262E" stroke-width="1"/>
+    <rect x="428" y="304" width="3" height="106" fill="#2A2D33"/>
+    <rect x="444" y="317" width="24" height="18" fill="#D20515"/>
+    <text x="456" y="329.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800">06</text>
+    <text x="476" y="330.5" fill="#FFFFFF" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.6">JINNI INFLATION DASHBOARD</text>
+    <text x="806" y="329" text-anchor="end" fill="#6F7582" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">2025</text>
+    <text x="444" y="355" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Executive Flutter tablet dashboard tracking food</text>
+    <text x="444" y="372" fill="#A9AEB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">price stability and regional inflation trends.</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700">
+      <rect x="444" y="384" width="56" height="17" fill="#1A1D24"/><text x="472" y="395.5" text-anchor="middle" fill="#E4E7ED">FLUTTER</text>
+      <rect x="506" y="384" width="40" height="17" fill="#1A1D24"/><text x="526" y="395.5" text-anchor="middle" fill="#E4E7ED">DART</text>
+      <rect x="552" y="384" width="60" height="17" fill="#1A1D24"/><text x="582" y="395.5" text-anchor="middle" fill="#E4E7ED">REST API</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="427" rx="6" fill="none" stroke="#23252C" stroke-width="1"/>
+</svg>

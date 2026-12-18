@@ -1,33 +1,29 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Muhammad Suhairi, Full-Stack and Systems Engineer" src="./assets/hero-light.svg" width="100%">
-</picture>
+<p align="center">
+  <a href="https://suhairi-portfolio.vercel.app">
+    <img src="./assets/01-hero.svg" alt="Muhammad Suhairi, Full-Stack and Systems Engineer" width="100%">
+  </a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg">
-  <img alt="Technology Ticker" src="./assets/marquee-light.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="./assets/02-ticker.svg" alt="Broadcast Stack Ticker" width="100%">
+</p>
 
-I build software and run production systems in Jakarta. Day to day I ship web and mobile apps with Next.js, TypeScript, Go, Python, Laravel, and Flutter, picking whatever fits the job. On the operations side I trace live logs across Kubernetes clusters and Linux hosts to catch memory leaks and 5xx spikes before users notice them.
+<p align="center">
+  <img src="./assets/03-scouting.svg" alt="Scouting Report and Profile Brief" width="100%">
+</p>
 
-Most repositories here stay private because they hold client work or internal systems running on my own server. This year I have put a lot of hours into AI workflow automation using n8n, Groq, Gemini, and local Ollama models.
+<p align="center">
+  <img src="./assets/04-highlights.svg" alt="Match Highlights, Selected Builds" width="100%">
+</p>
 
-It runs on Linux.
+<p align="center">
+  <img src="./assets/05-formation.svg" alt="Tech Formation, Complete Stack" width="100%">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg">
-  <img alt="Selected Work" src="./assets/works-light.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="./assets/06-contact.svg" alt="Full-Time Contact Banner" width="100%">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
-  <img alt="Technical Architecture and Stack" src="./assets/architecture-light.svg" width="100%">
-</picture>
-
----
-
-Reach me at [muhsuhairi14@gmail.com](mailto:muhsuhairi14@gmail.com) or on [LinkedIn](https://linkedin.com/in/suhairi14). More work lives at [suhairi-portfolio.vercel.app](https://suhairi-portfolio.vercel.app).
+<p align="center">
+  <a href="mailto:muhsuhairi14@gmail.com"><img src="./assets/btn-email.svg" alt="Email muhsuhairi14@gmail.com" height="40"></a>&nbsp;&nbsp;<a href="https://suhairi-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Live Portfolio" height="40"></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/suhairi14"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+</p>
