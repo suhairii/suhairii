@@ -72,7 +72,7 @@
       <line x1="570" y1="236" x2="802" y2="236" stroke="#1E2129" stroke-width="1"/>
 
       <text x="570" y="255" fill="#6F7582">STATUS</text>
-      <circle cx="678" cy="251.5" r="3" fill="#22C55E">
+      <circle cx="712" cy="251.5" r="3" fill="#22C55E">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
       </circle>
       <text x="802" y="255" text-anchor="end" fill="#FFFFFF" font-weight="700">Open to remote</text>

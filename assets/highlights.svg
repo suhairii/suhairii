@@ -21,8 +21,8 @@
     </rect>
     <rect x="24" y="19" width="6" height="6" fill="#D20515"/>
     <text x="38" y="25.5" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.6">SCENE 03  /  MATCH HIGHLIGHTS</text>
-    <rect x="698" y="12" width="118" height="20" fill="#FFFFFF"/>
-    <text x="757" y="25" text-anchor="middle" fill="#101114" font-family="'Barlow Condensed', 'Arial Narrow', 'Liberation Sans Narrow', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="900" letter-spacing="1">06 FEATURED BUILDS</text>
+    <rect x="660" y="12" width="156" height="20" fill="#FFFFFF"/>
+    <text x="738" y="25" text-anchor="middle" fill="#101114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="800" letter-spacing="0.9">06 FEATURED BUILDS</text>
 
     <!-- CARD 01: VOLTRA -->
     <rect x="20" y="60" width="392" height="110" fill="#101216" stroke="#23262E" stroke-width="1"/>

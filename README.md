@@ -1,27 +1,27 @@
 <p align="center">
   <a href="https://suhairi-portfolio.vercel.app">
-    <img src="./assets/01-hero.svg" alt="Muhammad Suhairi, Full-Stack and Systems Engineer" width="100%">
+    <img src="./assets/hero.svg" alt="Muhammad Suhairi, Full-Stack and Systems Engineer" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/02-ticker.svg" alt="Broadcast Stack Ticker" width="100%">
+  <img src="./assets/ticker.svg" alt="Broadcast Stack Ticker" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/03-scouting.svg" alt="Scouting Report and Profile Brief" width="100%">
+  <img src="./assets/scouting.svg" alt="Scouting Report and Profile Brief" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/04-highlights.svg" alt="Match Highlights, Selected Builds" width="100%">
+  <img src="./assets/highlights.svg" alt="Match Highlights, Selected Builds" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/05-formation.svg" alt="Tech Formation, Complete Stack" width="100%">
+  <img src="./assets/formation.svg" alt="Tech Formation, Complete Stack" width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/06-contact.svg" alt="Full-Time Contact Banner" width="100%">
+  <img src="./assets/contact.svg" alt="Full-Time Contact Banner" width="100%">
 </p>
 
 <p align="center">
