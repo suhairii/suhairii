@@ -1,36 +1,33 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Muhammad Suhairi, Web applications and Linux automation" src="./assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Muhammad Suhairi, Full-Stack and Systems Engineer" src="./assets/hero-light.svg" width="100%">
 </picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg">
+  <img alt="Technology Ticker" src="./assets/marquee-light.svg" width="100%">
+</picture>
 
-I build web apps and scripts in Indonesia. Most of my repositories stay private because they run on my own Linux server or connect to daily operations work.
+I build software and run production systems in Jakarta. Day to day I ship web and mobile apps with Next.js, TypeScript, Go, Python, Laravel, and Flutter, picking whatever fits the job. On the operations side I trace live logs across Kubernetes clusters and Linux hosts to catch memory leaks and 5xx spikes before users notice them.
 
-Most days I split time between TypeScript and Python. When a project needs a browser UI I reach for Next.js or Svelte, and on the backend I wire up small FastAPI or Flask services managed by systemd timers instead of heavier stacks. This year most of that work has gone into service telemetry and scheduled media pipelines.
+Most repositories here stay private because they hold client work or internal systems running on my own server. This year I have put a lot of hours into AI workflow automation using n8n, Groq, Gemini, and local Ollama models.
 
-It runs at home.
+It runs on Linux.
 
-### Selected Systems
-
-| System | Stack | Scope |
-| :--- | :--- | :--- |
-| `ops-telemetry-log` | Python, systemd | Captures daily health snapshots and pipeline metric logs across local services. |
-| `virtual-ai-village` | Python, Web UI | Shows live status for background agents and media runs in a 3D pixel view. |
-| `offline-qc` | JavaScript, HTML | Handles field quality-control checks with an offline-first frontend and sync backend. |
-| `passkey-auth-mvp` | TypeScript | Tests passwordless WebAuthn login and passkey registration flows. |
-| `cv-screener` | TypeScript | Parses and compares candidate resumes against job requirements. |
-| `atam-vs-aiman` | JavaScript | Browser fighting game built as a weekend experiment. |
-
-### Tooling
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg">
+  <img alt="Selected Work" src="./assets/works-light.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Environment and Tooling" src="./assets/stack-light.svg" width="100%">
+  <img alt="Technical Architecture and Stack" src="./assets/stack-light.svg" width="100%">
 </picture>
 
 ---
 
-If you want to reach out, open an issue in this repository.
+Reach me at [muhsuhairi14@gmail.com](mailto:muhsuhairi14@gmail.com) or on [LinkedIn](https://linkedin.com/in/suhairi14). More work lives at [suhairi-portfolio.vercel.app](https://suhairi-portfolio.vercel.app).

@@ -1,51 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" role="img" aria-label="Environment and Tooling">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="222" viewBox="0 0 840 222" role="img" aria-label="Technical Architecture and Stack">
   <defs>
-    <clipPath id="stack-clip-dark">
-      <rect x="0.5" y="0.5" width="839" height="163" rx="8"/>
+    <clipPath id="st-clip-d">
+      <rect x="0.5" y="0.5" width="839" height="221" rx="10"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#stack-clip-dark)">
-    <rect width="840" height="164" fill="#0f141b"/>
-    <rect x="0" y="0" width="840" height="36" fill="#131922"/>
-    <line x1="0" y1="36" x2="840" y2="36" stroke="#262c36" stroke-width="1"/>
+  <g clip-path="url(#st-clip-d)">
+    <rect width="840" height="222" fill="#0a0c10"/>
+    <rect x="0" y="0" width="840" height="40" fill="#0e1117"/>
+    <line x1="0" y1="40" x2="840" y2="40" stroke="#222731" stroke-width="1"/>
 
-    <text x="24" y="22" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">ENVIRONMENT &amp; TOOLING</text>
-    <text x="816" y="22" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1">DAILY STACK</text>
+    <text x="28" y="24" fill="#d8dce3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">TECHNICAL ARCHITECTURE</text>
+    <text x="812" y="24" text-anchor="end" fill="#68707c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">COMPLETE STACK</text>
 
     <!-- Column dividers -->
-    <line x1="210" y1="36" x2="210" y2="164" stroke="#262c36" stroke-width="1"/>
-    <line x1="420" y1="36" x2="420" y2="164" stroke="#262c36" stroke-width="1"/>
-    <line x1="630" y1="36" x2="630" y2="164" stroke="#262c36" stroke-width="1"/>
+    <line x1="210" y1="40" x2="210" y2="222" stroke="#1c212b" stroke-width="1"/>
+    <line x1="420" y1="40" x2="420" y2="222" stroke="#1c212b" stroke-width="1"/>
+    <line x1="630" y1="40" x2="630" y2="222" stroke="#1c212b" stroke-width="1"/>
 
-    <!-- Column 1: Languages -->
-    <text x="24" y="62" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">LANGUAGES</text>
-    <text x="24" y="88" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Python</text>
-    <text x="24" y="108" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">TypeScript</text>
-    <text x="24" y="128" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">JavaScript</text>
-    <text x="24" y="148" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Bash / SQL</text>
+    <!-- Column 1: Languages & UI -->
+    <text x="24" y="67" fill="#c8a97e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.3">I. LANGUAGES &amp; UI</text>
+    <text x="24" y="94" fill="#f3f1ec" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Python / TypeScript</text>
+    <text x="24" y="115" fill="#e0e3e8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Go (Golang) / Bash</text>
+    <text x="24" y="136" fill="#cfd4dc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">JavaScript / PHP / Dart</text>
+    <text x="24" y="157" fill="#b7bec9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Next.js / React</text>
+    <text x="24" y="178" fill="#9da5b1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Svelte / Vite / Tailwind</text>
+    <text x="24" y="199" fill="#858e9b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Flutter / HTML &amp; CSS</text>
 
-    <!-- Column 2: Frontend -->
-    <text x="234" y="62" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">FRONTEND</text>
-    <text x="234" y="88" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Next.js</text>
-    <text x="234" y="108" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Svelte / Vite</text>
-    <text x="234" y="128" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">React</text>
-    <text x="234" y="148" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">HTML / CSS</text>
+    <!-- Column 2: Backend & Data -->
+    <text x="234" y="67" fill="#c8a97e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.3">II. BACKEND &amp; DATA</text>
+    <text x="234" y="94" fill="#f3f1ec" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Django / Laravel</text>
+    <text x="234" y="115" fill="#e0e3e8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">FastAPI / Flask</text>
+    <text x="234" y="136" fill="#cfd4dc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Node.js / REST APIs</text>
+    <text x="234" y="157" fill="#b7bec9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">PostgreSQL (Supabase)</text>
+    <text x="234" y="178" fill="#9da5b1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">MySQL / Firebase</text>
+    <text x="234" y="199" fill="#858e9b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">JWT / Webhooks / SQL</text>
 
-    <!-- Column 3: Backend -->
-    <text x="444" y="62" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">BACKEND</text>
-    <text x="444" y="88" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">FastAPI</text>
-    <text x="444" y="108" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Flask</text>
-    <text x="444" y="128" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Django / Laravel</text>
-    <text x="444" y="148" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">REST APIs</text>
+    <!-- Column 3: Cloud & Systems -->
+    <text x="444" y="67" fill="#c8a97e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.3">III. CLOUD &amp; OPS</text>
+    <text x="444" y="94" fill="#f3f1ec" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Tencent Cloud (CVM/CLB)</text>
+    <text x="444" y="115" fill="#e0e3e8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Kubernetes (TKE)</text>
+    <text x="444" y="136" fill="#cfd4dc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">CLS &amp; APM Telemetry</text>
+    <text x="444" y="157" fill="#b7bec9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Arch Linux / systemd</text>
+    <text x="444" y="178" fill="#9da5b1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Docker / Nginx</text>
+    <text x="444" y="199" fill="#858e9b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Tailscale / Synology</text>
 
-    <!-- Column 4: Infrastructure -->
-    <text x="654" y="62" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">INFRASTRUCTURE</text>
-    <text x="654" y="88" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Linux / systemd</text>
-    <text x="654" y="108" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Docker</text>
-    <text x="654" y="128" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Nginx / Proxies</text>
-    <text x="654" y="148" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Playwright</text>
+    <!-- Column 4: AI & Automation -->
+    <text x="654" y="67" fill="#c8a97e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.3">IV. AI &amp; AUTOMATION</text>
+    <text x="654" y="94" fill="#f3f1ec" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">n8n Workflows</text>
+    <text x="654" y="115" fill="#e0e3e8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Agent Orchestration</text>
+    <text x="654" y="136" fill="#cfd4dc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Ollama / Groq / Gemini</text>
+    <text x="654" y="157" fill="#b7bec9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Speech-to-Text (Vexa)</text>
+    <text x="654" y="178" fill="#9da5b1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Playwright Automation</text>
+    <text x="654" y="199" fill="#858e9b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">LLMOps / Discord API</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="163" rx="8" fill="none" stroke="#262c36" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="221" rx="10" fill="none" stroke="#222731" stroke-width="1"/>
 </svg>
