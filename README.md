@@ -23,9 +23,9 @@ It runs on Linux.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Technical Architecture and Stack" src="./assets/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
+  <img alt="Technical Architecture and Stack" src="./assets/architecture-light.svg" width="100%">
 </picture>
 
 ---
